@@ -1,4 +1,3 @@
-// კარანტინის რეჟიმი: guardian.js-ის ასლი კარანტინის წესებით
 const isQuarantine = true;
 const age = 25;
 const rank = "guest";
@@ -7,7 +6,6 @@ const arrivalHour = 14;
 const debt = 0;
 
 // 1) შესვლის უფლება
-// ოსტატის შტოები კარანტინის შტოზე წინ დგას, რადგან ოსტატი კარანტინშიც შედის
 let decision;
 if (rank === "master" && age < 18) {
   decision = "ახალგაზრდა ოსტატი: შესვლა მხოლოდ მეურვე ოსტატთან ერთად";
@@ -57,7 +55,7 @@ if (arrivalHour >= 22 || arrivalHour < 6) {
   nightText = "დღის რეჟიმი";
 }
 
-// 4) ვალი ternary-ით
+// 4) ვალი
 const debtText = debt > 0 ? `ვალი: ${debt} მონეტა` : "ვალი არ არის";
 
 // 5) მცველის ანგარიში

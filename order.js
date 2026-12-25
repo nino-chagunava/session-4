@@ -5,7 +5,7 @@ const isMember = true;
 
 const count = Number(itemsText);
 
-// 0 და NaN falsy-ა, უარყოფითი რიცხვი კი ცალკე მოწმდება
+// 0 და NaN falsy-ა. უარყოფითი რიცხვი კი ცალკე მოწმდება
 if (!count || count < 0) {
   console.log("რაოდენობა არასწორია");
 } else {
@@ -28,7 +28,7 @@ if (!count || count < 0) {
       isUnknownPromo = true;
   }
 
-  // წევრს 20 მონეტიდან დამატებით 5% ეკუთვნის
+  // 20 მონეტიდან დამატებით 5% ეკუთვნის
   if (isMember && subtotal >= 20) {
     percent += 5;
   }
